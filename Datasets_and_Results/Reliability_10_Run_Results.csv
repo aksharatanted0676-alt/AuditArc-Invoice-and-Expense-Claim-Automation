@@ -1,0 +1,11 @@
+Run_Number,Status,Invoice_ID,PO_ID,Invoice_Date,Vendor_Name,Buyer_Name,Product,Quantity,Unit_Price,Subtotal,GST_Percentage,GST_Amount,Grand_Total,Currency,Error
+1,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+2,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+3,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+4,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+5,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+6,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+7,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+8,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+9,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,
+10,Success,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR,

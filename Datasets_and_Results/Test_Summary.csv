@@ -1,0 +1,7 @@
+Metric,Result
+Total Invoices,50
+Verified Invoices,16
+Flagged Invoices,34
+Expected Status Matches,50
+Expected Status Mismatches,0
+Status Agreement,100.00%

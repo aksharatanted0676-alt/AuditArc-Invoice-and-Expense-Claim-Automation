@@ -1,0 +1,51 @@
+Test_Case_ID,Invoice_ID,PO_ID,Invoice_Date,Vendor_Name,Buyer_Name,Product,Quantity,Unit_Price,Subtotal,GST_Percentage,GST_Amount,Grand_Total,Currency
+TC-01,INV-2026-001,PO-2026-001,2026-11-10,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),10,3700.0,37000.0,18,6660.0,43660.0,INR
+TC-02,INV-2026-002,PO-2026-002,2026-10-13,Yamuna TechPeripherals LLP,AuditArc FinServe Pvt. Ltd.,Ergonomic Mesh Office Chair,26,8700.0,226200.0,18,40716.0,266916.0,INR
+TC-03,INV-2026-003,PO-2026-003,2026-10-21,Indraprastha Stationery & Print Co.,AuditArc FinServe Pvt. Ltd.,A4 Copier Paper 80 GSM (Box of 5 Reams),11,1500.0,16500.0,12,1980.0,18480.0,INR
+TC-04,INV-2026-004,PO-2026-004,2026-10-11,Narmada Cloud & IT Services Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,24-inch IPS Business Monitor,6,15000.0,90000.0,18,16200.0,106200.0,INR
+TC-05,INV-2026-005,PO-2026-005,2026-10-14,Vindhya Ergonomic Furniture Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Enterprise Wi-Fi 6 Access Point,20,11300.0,226000.0,18,40680.0,266680.0,INR
+TC-06,INV-2026-006,PO-2026-006,2026-10-21,Kaveri Enterprise Solutions LLP,AuditArc FinServe Pvt. Ltd.,USB-C Multiport Docking Station,17,4500.0,76500.0,18,13770.0,90270.0,INR
+TC-07,INV-2026-007,PO-2026-007,2026-11-22,Satpura Facility Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Commercial Heavy-Duty Paper Shredder,6,10750.0,64500.0,18,11610.0,76110.0,INR
+TC-08,INV-2026-008,PO-2026-008,2026-10-13,Godavari Digital Infrastructure Ltd.,AuditArc FinServe Pvt. Ltd.,Conference Room LED Projector,4,32100.0,128400.0,28,35952.0,164352.0,INR
+TC-09,INV-2026-009,PO-2026-009,2026-10-27,Chambal Paper & Packaging Co.,AuditArc FinServe Pvt. Ltd.,Wireless Keyboard & Mouse Combo,15,1850.0,27750.0,18,4995.0,32745.0,INR
+TC-10,INV-2026-010,PO-2026-901,2026-11-26,Kaveri Enterprise Solutions LLP,AuditArc FinServe Pvt. Ltd.,USB-C Multiport Docking Station,12,4500.0,54000.0,18,9720.0,63720.0,INR
+TC-11,INV-2026-011,PO-2026-010,2026-10-17,Shivalik Networking Hardware Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,UPS Battery Backup 1100VA,20,1250.0,25000.0,18,4500.0,29500.0,INR
+TC-12,INV-2026-012,PO-2026-011,2026-10-20,Deccan Software Licensing LLP,AuditArc FinServe Pvt. Ltd.,Steel Lockable Filing Cabinet (4-Drawer),9,12300.0,110700.0,18,19926.0,130626.0,INR
+TC-13,INV-2026-013,PO-2026-012,2026-11-13,Malwa Corporate Pantry Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Modular Conference Table (8-Seater),10,28500.0,285000.0,18,51300.0,336300.0,INR
+TC-14,INV-2026-014,PO-2026-013,2026-11-14,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,UPS Battery Backup 1100VA,12,6250.0,75000.0,28,21000.0,96000.0,INR
+TC-15,INV-2026-015,PO-2026-014,2026-02-30,Yamuna TechPeripherals LLP,AuditArc FinServe Pvt. Ltd.,Spiral Binding & Lamination Kit,17,2300.0,39100.0,12,4692.0,43792.0,INR
+TC-16,INV-2026-016,PO-2026-902,2026-11-28,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,A4 Copier Paper 80 GSM (Box of 5 Reams),7,1400.0,9800.0,12,1176.0,10976.0,INR
+TC-17,INV-2026-017,PO-2026-015,2026-11-09,Satpura Facility Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Biometric Attendance Terminal,5,8100.0,40500.0,18,7290.0,47790.0,INR
+TC-18,INV-2026-018,PO-2026-016,2026-11-08,Narmada Cloud & IT Services Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Corporate Tea & Coffee Premix Pack (10 kg),8,2400.0,19200.0,28,5376.0,24576.0,INR
+TC-19,INV-2026-019,PO-2026-017,2026-10-15,Vindhya Ergonomic Furniture Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Desk Whiteboard & Marker Bundle,19,1600.0,30400.0,12,3648.0,34048.0,INR
+TC-20,INV-2026-020,PO-2026-018,2026-10-22,Kaveri Enterprise Solutions LLP,AuditArc FinServe Pvt. Ltd.,Barcode & Receipt Thermal Printer,12,4100.0,49200.0,18,8856.0,58056.0,INR
+TC-21,INV-2026-021,PO-2026-019,2026-11-02,Satpura Facility Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Barcode & Receipt Thermal Printer,17,7300.0,124100.0,18,22338.0,146438.0,INR
+TC-22,INV-2026-022,PO-2026-020,2026-11-19,Godavari Digital Infrastructure Ltd.,AuditArc FinServe Pvt. Ltd.,ABC Dry Powder Fire Extinguisher (4 kg),12,2700.0,32400.0,18,5832.0,38232.0,INR
+TC-23,INV-2026-023,PO-2026-021,2026-10-26,Chambal Paper & Packaging Co.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),23,3200.0,74350.0,18,13248.0,86848.0,INR
+TC-24,INV-2026-024,PO-2026-022,2026-11-12,Shivalik Networking Hardware Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Ergonomic Mesh Office Chair,7,9000.0,63000.0,18,11340.0,74340.0,INR
+TC-25,INV-2026-025,PO-2026-023,2026-11-08,Deccan Software Licensing LLP,AuditArc FinServe Pvt. Ltd.,A4 Copier Paper 80 GSM (Box of 5 Reams),2,1400.0,2800.0,12,336.0,3136.0,INR
+TC-26,INV-2026-026,PO-2026-024,2026-10-20,Malwa Corporate Pantry Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,24-inch IPS Business Monitor,8,14500.0,116000.0,18,20880.0,136880.0,INR
+TC-27,INV-2026-027,PO-2026-025,2026-10-03,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Enterprise Wi-Fi 6 Access Point,19,11200.0,212800.0,18,38304.0,251104.0,INR
+TC-28,INV-2026-028,PO-2026-026,2026-11-08,Yamuna TechPeripherals LLP,AuditArc FinServe Pvt. Ltd.,USB-C Multiport Docking Station,23,4500.0,103500.0,18,18630.0,121530.0,INR
+TC-29,INV-2026-029,PO-2026-027,2026-11-17,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Commercial Heavy-Duty Paper Shredder,7,10000.0,70000.0,18,12600.0,82600.0,INR
+TC-30,INV-2026-030,PO-2026-903,2026-11-15,Vindhya Ergonomic Furniture Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,UPS Battery Backup 1100VA,13,5400.0,70200.0,28,19656.0,89856.0,INR
+TC-31,INV-2026-031,PO-2026-028,2026-11-17,Narmada Cloud & IT Services Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,24-inch IPS Business Monitor,2,32000.0,64000.0,28,17920.0,81920.0,INR
+TC-32,INV-2026-032,PO-2026-029,2026-10-09,Vindhya Ergonomic Furniture Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Wireless Keyboard & Mouse Combo,14,1950.0,27300.0,18,4914.0,32214.0,INR
+TC-33,INV-2026-033,PO-2026-030,2026-10-18,Chambal Paper & Packaging Co.,AuditArc FinServe Pvt. Ltd.,Annual Endpoint Security License (1 Seat),6,1250.0,7500.0,18,1350.0,8850.0,INR
+TC-34,INV-2026-034,PO-2026-031,2026-11-28,Satpura Facility Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Steel Lockable Filing Cabinet (4-Drawer),7,13100.0,91700.0,12,11004.0,102704.0,INR
+TC-35,INV-2026-035,PO-2026-032,2026-11-08,Godavari Digital Infrastructure Ltd.,AuditArc FinServe Pvt. Ltd.,Modular Conference Table (8-Seater),14,28300.0,396200.0,18,71316.0,467516.0,INR
+TC-36,INV-2026-036,PO-2026-033,2026-11-16,Chambal Paper & Packaging Co.,AuditArc FinServe Pvt. Ltd.,UPS Battery Backup 1100VA,14,5500.0,77000.0,28,21560.0,98560.0,INR
+TC-37,INV-2026-037,PO-2026-034,2026-10-31,Shivalik Networking Hardware Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Spiral Binding & Lamination Kit,11,2400.0,27150.0,12,3168.0,29568.0,INR
+TC-38,INV-2026-038,PO-2026-035,2026-11-09,Deccan Software Licensing LLP,AuditArc FinServe Pvt. Ltd.,Biometric Attendance Terminal,18,7600.0,136800.0,18,25074.0,161874.0,INR
+TC-39,INV-2026-039,PO-2026-036,2026-10-28,Malwa Corporate Pantry Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Corporate Tea & Coffee Premix Pack (10 kg),2,2600.0,5200.0,5,260.0,5460.0,INR
+TC-40,INV-2026-040,PO-2026-037,2026-11-23,Aravalli Office Systems Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Desk Whiteboard & Marker Bundle,14,1200.0,16800.0,12,2016.0,19816.0,INR
+TC-41,INV-2026-041,PO-2026-038,2026-11-20,Yamuna TechPeripherals LLP,AuditArc FinServe Pvt. Ltd.,CAT6 Ethernet Patch Cable Roll (100m),8,4100.0,32800.0,18,5904.0,38104.0,INR
+TC-42,INV-2026-042,PO-2026-039,2026-11-06,Indraprastha Stationery & Print Co.,AuditArc FinServe Pvt. Ltd.,Barcode & Receipt Thermal Printer,8,7000.0,56000.0,18,10080.0,65480.0,INR
+TC-43,,PO-2026-040,2026-10-30,Narmada Cloud & IT Services Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,ABC Dry Powder Fire Extinguisher (4 kg),22,2500.0,55000.0,18,9900.0,64900.0,INR
+TC-44,INV-2026-044,PO-2026-041,2026-11-05,Vindhya Ergonomic Furniture Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,Laser Printer Toner Cartridge (Black),5,3200.0,16000.0,18,3330.0,19330.0,INR
+TC-45,INV-2026-045,PO-2026-042,2026-11-26,Kaveri Enterprise Solutions LLP,AuditArc FinServe Pvt. Ltd.,Ergonomic Mesh Office Chair,5,9200.0,46000.0,18,8280.0,54280.0,INR
+TC-46,INV-2026-046,PO-2026-043,2026-11-23,Satpura Facility Supplies Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,A4 Copier Paper 80 GSM (Box of 5 Reams),24,1600.0,38400.0,12,4608.0,43008.0,INR
+TC-47,INV-2026-047,PO-2026-044,2026-11-07,Godavari Digital Infrastructure Ltd.,AuditArc FinServe Pvt. Ltd.,24-inch IPS Business Monitor,19,14600.0,277400.0,18,49932.0,327332.0,INR
+TC-48,INV-2026-048,PO-2026-045,2026-11-13,Deccan Software Licensing LLP,AuditArc FinServe Pvt. Ltd.,Enterprise Wi-Fi 6 Access Point,5,11200.0,56000.0,18,10080.0,66080.0,INR
+TC-49,,PO-2026-046,2026-11-26,Shivalik Networking Hardware Pvt. Ltd.,AuditArc FinServe Pvt. Ltd.,USB-C Multiport Docking Station,24,4500.0,108000.0,18,19440.0,127440.0,INR
+TC-50,INV-2026-050,PO-2026-047,2026-11-09,Deccan Software Licensing LLP,AuditArc FinServe Pvt. Ltd.,Commercial Heavy-Duty Paper Shredder,15,10000.0,150000.0,18,27000.0,177000.0,INR

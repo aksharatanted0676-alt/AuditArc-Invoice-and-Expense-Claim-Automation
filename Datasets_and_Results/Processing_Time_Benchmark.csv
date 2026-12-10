@@ -1,0 +1,5 @@
+Metric,Value
+Total invoices,50
+Invoices with extracted values,50
+Automated processing time (seconds),281.78
+Average time per invoice (seconds),5.64
